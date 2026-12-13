@@ -2,7 +2,7 @@
 
 ## Server
 
-- port: 4000
+- port: 3000
 - host: localhost
 
 ## Database
